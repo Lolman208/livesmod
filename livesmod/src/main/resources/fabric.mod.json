@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "livesmod",
+  "version": "1.0.0",
+  "name": "Lives Mod",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.livesmod.LivesMod"
+    ]
+  },
+  "depends": {
+    "minecraft": "1.21.1",
+    "fabricloader": ">=0.15.6",
+    "fabric-api": "*"
+  }
+}
